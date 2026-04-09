@@ -1,0 +1,5 @@
+{
+  "hoodie": { "like": 3, "dislike": 0, "score": 0.75 },
+  "jeans": { "like": 1, "dislike": 0, "score": 0.5 },
+  "kurti": { "like": 1, "dislike": 2, "score": 0.25 }
+}

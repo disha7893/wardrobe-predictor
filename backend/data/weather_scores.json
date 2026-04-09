@@ -1,0 +1,13 @@
+{
+  "city": "Vadodara",
+  "temperature": 18.56,
+  "humidity": 33,
+  "scores": {
+    "hoodie": 0.86,
+    "jacket": 0.86,
+    "t-shirt": 0.42,
+    "kurti": 0.54,
+    "jeans": 0.64
+  },
+  "timestamp": "2026-01-16 00:33:49"
+}

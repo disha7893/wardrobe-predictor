@@ -1,0 +1,16 @@
+Category,Trend_Score,Weather_Score,Preference_Score
+hoodie,0.8,0.86,"{'like': 3, 'dislike': 0, 'score': 0.75}"
+sweatshirt,0.79,0.0,0
+ethnic wear,0.65,0.0,0
+shorts,0.67,0.0,0
+shirt,0.7,0.0,0
+formal pants,0.55,0.0,0
+jacket,0.73,0.86,0
+dress,0.82,0.0,0
+saree,0.6,0.0,0
+cargo pants,0.74,0.0,0
+kurti,0.68,0.54,"{'like': 1, 'dislike': 2, 'score': 0.25}"
+jeans,0.78,0.64,"{'like': 1, 'dislike': 0, 'score': 0.5}"
+skirt,0.69,0.0,0
+oversized hoodie,0.85,0.0,0
+t-shirt,0.76,0.42,0
